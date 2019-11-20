@@ -7,7 +7,11 @@ Este proceso lo hemos repetido 3 veces debido a encontrábamos fallos al finaliz
 
 Después de realizar a papel los casos de uso, los pasamos al Visual Paradigm 2 veces porque pusimos muchos casos de uso, por lo que para que el calendario nos cuadrara decidimos volverlos a hacer para poder entregar más de la mitad de las iteraciones del proyecto.
 
-A continuación, intentamos hacer las conexiones entre el Maven y GitHub donde también tuvimos problemas ya que 
+A continuación, intentamos hacer las conexiones entre el Maven y GitHub donde también tuvimos problemas ya que todavía no teníamos los conocimientos necesarios para saber como conectar GitHub con Eclipse.
+
+Después de ir a una tutoría con nuestro profesor de práctica, comprendimos como crear los módulos en el Eclipse con Maven y a partir de ahí empezamos a hacer la primera iteración con el primer diagrama de caso de uso, diagrama de clase. En la siguiente clase de practicas nos dimos cuenta que nos faltaban los diagramas de análisis por lo tanto los estamos haciendo al día de hoy para completar nuestro archivo de Visual Paradigm. 
+
+En la primera iteración tuvimos problemas en el GitHub ya que al subir los archivos y hacer Pull Request aparecía que había "Conflictos en la rama que había que resolver"  y no dejaba hacer el Merge. Nuestra solución fue como un buen informático borrar y volver a subir todo, y ya así nos funciono todo.
 
 
 
