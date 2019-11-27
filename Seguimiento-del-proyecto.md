@@ -13,5 +13,14 @@ Después de ir a una tutoría con nuestro profesor de práctica, comprendimos co
 
 En la primera iteración tuvimos problemas en el GitHub ya que al subir los archivos y hacer Pull Request aparecía que había "Conflictos en la rama que había que resolver"  y no dejaba hacer el Merge. Nuestra solución fue como un buen informático borrar y volver a subir todo, y ya así nos funciono todo.
 
+En la segunda iteración se produjeron errores al generar el código que se genera automáticamente con el Visual Paradigm. Después de muchos quebraderos de cabezas, nos dimos cuenta que era por errores de sintaxis en las clases. Al corregirlos ya no había problemas al generar el código.
+
+En la tercera iteración, después de una clase de prácticas nos dimos cuenta de que además de hacer los diagramas de casos de uso y los de clases, también había que hacer los diagramas de secuencia y los diagramas de comunicación. A partir de esta iteración hemos hecho los 4 diagramas para las siguientes iteraciones.
+
+En las últimas iteraciones no tuvimos ningún problema.
+
+
+
+
 
 
