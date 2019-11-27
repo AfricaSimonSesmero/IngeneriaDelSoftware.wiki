@@ -19,6 +19,7 @@ En la tercera iteración, después de una clase de prácticas nos dimos cuenta d
 
 En las últimas iteraciones no tuvimos ningún problema.
 
+Por último, en la última sesión de prácticas dedicada a esta parte de las prácticas nos enteramos que la versión se debe especificar cuando realizas el pull request de cada iteración. Nuestra solución ha sido editar el mensaje que asociamos al commit para que refleje la versión.
 
 
 
