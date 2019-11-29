@@ -22,4 +22,4 @@ En las últimas iteraciones no tuvimos ningún problema.
 Por último, en la última sesión de prácticas dedicada a esta parte de las prácticas nos enteramos que la versión se debe especificar cuando realizas el pull request de cada iteración. Nuestra solución ha sido editar el mensaje que asociamos al commit para que refleje la versión.
 
 
-Posdata, como la entrega del proyecto era el día 29711/2019 y en nuestra planificación la iteración 8 empieza 30/11/19 y acaba el día no la hemos podido realizar todavía 13/12/19
+Posdata, como la entrega del proyecto era el día 29/11/2019 y en nuestra planificación la iteración 8 empieza 30/11/19 y acaba el día no la hemos podido realizar todavía 13/12/19
